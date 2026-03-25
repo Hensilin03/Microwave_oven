@@ -41,21 +41,21 @@ It supports multiple cooking modes, time/temperature control, and basic safety h
 ## System Flow
 ```
 Power ON
-?
+↓
 Main Menu
-?
+↓
 User Action
-??? 1/2/3 ? Select Mode
-?     ??? Micro / Grill ? Set Time ? # (Start) ? Cooking ? Time Up ? Buzzer ? Menu
-?     ??? Convection ? Set Temp ? Preheat ? Set Time ? # (Start) ? Cooking ? Time Up ? Buzzer ? Menu
-?
-??? 4 ? Quick Start (30 sec cooking)
-      ?
+├── 1/2/3 → Select Mode
+│     ├── Micro / Grill → Set Time → # (Start) → Cooking → Time Up → Buzzer → Menu
+│     └── Convection → Set Temp → Preheat → Set Time → # (Start) → Cooking → Time Up → Buzzer → Menu
+│
+└── 4 → Quick Start (30 sec cooking)
+      ↓
    Cooking
-      ?
-   (4 ? Add Time, 5 ? Pause, 6 ? Stop)
-      ?
-   Time Up ? Buzzer ? Menu
+      ↓
+   (4 → Add Time / Resume, 5 → Pause, 6 → Stop)
+      ↓
+   Time Up → Buzzer → Menu
 ```
 
 ---
@@ -105,7 +105,7 @@ TIME : MM:SS
 
 **Set Temperature**
 ```
-SET TEMP <�C>
+SET TEMP <°C>
 TEMP : 000
 ```
 
@@ -153,4 +153,4 @@ ENJOY YOUR MEAL
 Hensilin Rithista S  
 Embedded Systems Project  
 PIC16F877A
-```
+
